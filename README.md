@@ -1,4 +1,4 @@
-# Md. Mahbubul Kabir Nishat 🚀  
+# Md. Mahbubul Kabir Nishat 
 **MS in Industrial & Production Engineering (BUET) | ERP Consultant at PwC | Smart Manufacturing & Industrial AI**
 
 [![Email](https://img.shields.io/badge/Email-mknishat.kuet%40gmail.com-red?style=flat-square&logo=gmail)](mailto:mknishat.kuet@gmail.com)
