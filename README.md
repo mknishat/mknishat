@@ -59,10 +59,10 @@ I bring together **industrial engineering fundamentals**, **data-driven intellig
 
 ## 🔬 Research Interests
 
--Operations Research
--Data-Driven decision making under uncertainty
--Machine Learning
--Stochastic Optimization
+- Operations Research
+- Data-Driven decision making under uncertainty
+- Machine Learning
+- Stochastic Optimization
  
 
 ---
