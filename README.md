@@ -59,11 +59,11 @@ I bring together **industrial engineering fundamentals**, **data-driven intellig
 
 ## 🔬 Research Interests
 
-- Smart & Connected Manufacturing Systems  
-- Industrial Artificial Intelligence (Industrial AI)  
-- Data-Driven Manufacturing Process Control  
-- Cyber-Physical Systems (CPS)  
-- Digital Twin-based Process Optimization  
+-Operations Research
+-Data-Driven decision making under uncertainty
+-Machine Learning
+-Stochastic Optimization
+ 
 
 ---
 
